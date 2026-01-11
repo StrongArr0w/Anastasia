@@ -1,4 +1,5 @@
 import { Hero } from "@/components/Hero";
+import { VideoDemo } from "@/components/VideoDemo";
 import { USP } from "@/components/USP";
 import { Benefits } from "@/components/Benefits";
 import { Pricing } from "@/components/Pricing";
@@ -12,6 +13,7 @@ const Index = () => {
   return (
     <div className="min-h-screen">
       <Hero />
+      <VideoDemo />
       <USP />
       <Benefits />
       <Pricing />

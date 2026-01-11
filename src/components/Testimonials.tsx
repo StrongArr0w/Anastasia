@@ -27,9 +27,9 @@ export const Testimonials = () => {
           Co mówią mistrzynie?
         </h2>
         <p className="text-center text-muted-foreground text-lg mb-12">
-          Dołącz do grona zadowolonych masterów
+          Dołącz do grona zadowolonych stylistek
         </p>
-        
+
         <div className="grid md:grid-cols-3 gap-8">
           {testimonials.map((testimonial, index) => (
             <div
@@ -43,11 +43,11 @@ export const Testimonials = () => {
                   <p className="text-sm text-muted-foreground">{testimonial.role}</p>
                 </div>
               </div>
-              
+
               <p className="text-muted-foreground leading-relaxed italic">
                 "{testimonial.content}"
               </p>
-              
+
               <div className="mt-4 flex gap-1">
                 {[...Array(5)].map((_, i) => (
                   <svg
